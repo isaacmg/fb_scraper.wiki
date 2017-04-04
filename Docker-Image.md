@@ -16,5 +16,6 @@ AWS_REGION=the_region
 BUCKET_NAME=your_bucket_name
 
 ```
-Then run `docker run —-env-file variables.list paddlesoft/fb-scraping`
+Then run `docker run --env-file variables.list paddlesoft/fb-scraping` This command may throw an error if not typed manually. It is very formatting picky!
+
 [Visit DockerHub](https://hub.docker.com/r/paddlesoft/fb-scraping/)
