@@ -1,4 +1,4 @@
-We have provided a DockerFile that is currently available on DockerHub. Use `docker pull paddlesoft/fb-scraping`
+We have provided a DockerFile that is currently available on DockerHub. Use `docker pull paddlesoft/fb-scraper`
 to get it. This is the same Dockerfile as the one located in /docker. In order to run the Dockerfile you must first create a .list file with the necessary environment variables. 
 Example variables.list 
 ```sh
