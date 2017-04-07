@@ -1,10 +1,12 @@
 We have provided a DockerFile that is currently available on DockerHub. Use `docker pull paddlesoft/fb-scraper`
-to get it. This is the same Dockerfile as the one located in /docker. In order to run the Dockerfile you must first create a .list file with the necessary environment variables. 
+to get it. This is the same Dockerfile as the one located in our main directory. In order to run the Dockerfile you must first create a variables.list file with the necessary environment variables. 
 Example variables.list 
 ```sh
 FB_ID=12345555
 FB_KEY=yourkey
 IDS=cnn,paddlesoft,msnbc
+# Include only if you want to scrape comments
+COMMENTS=1
 # In the future this will be required for specifying type of scrape. Not currently required.
 TYPE_OF_SCRAPE=full_no_kafka
 # Set to 1 if you want to use AWS. Something else if you don't.
