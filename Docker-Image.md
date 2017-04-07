@@ -7,7 +7,8 @@ FB_KEY=yourkey
 IDS=cnn,paddlesoft,msnbc
 # Include only if you want to scrape comments
 COMMENTS=1
-# In the future this will be required for specifying type of scrape. Not currently required.
+# In the future this will be required for specifying type of scrape. 
+# Not currently required.
 TYPE_OF_SCRAPE=full_no_kafka
 # Set to 1 if you want to use AWS. Something else if you don't.
 USE_AWS=1
