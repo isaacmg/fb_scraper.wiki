@@ -1,4 +1,4 @@
-We have provided a DockerFile that is currently available on DockerHub. Use `docker pull paddlesoft/fb-scraper`
+We have provided a DockerFile that is currently available on DockerHub. Use `docker pull paddlesoft/fb_scraper`
 to get it. This is the same Dockerfile as the one located in our main directory. In order to run the Dockerfile you must first create a variables.list file with the necessary environment variables. 
 Example variables.list 
 ```sh
@@ -19,6 +19,6 @@ AWS_REGION=the_region
 BUCKET_NAME=your_bucket_name
 
 ```
-Then run `docker run --env-file variables.list paddlesoft/fb-scraping` This command may throw an error if not typed manually. It is very formatting picky!
+Then run `docker run --env-file variables.list paddlesoft/fb_scraper` This command may throw an error if not typed manually. It is very formatting picky!
 
-[Visit DockerHub](https://hub.docker.com/r/paddlesoft/fb-scraper)
+[Visit DockerHub](https://hub.docker.com/r/paddlesoft/fb_scraper)
