@@ -7,10 +7,18 @@ FB_KEY=yourkey
 IDS=cnn,paddlesoft,msnbc
 # Include only if you want to scrape comments
 COMMENTS=1
-# Include below ONLY if you want to use Kafka. Note Kafka is currently not working due to issue #11.
+# Include below ONLY if you want to use Kafka.
 USE_KAFKA=1
 KAFKA_PORT=localhost:9092
-# Set to 1 if you want to use AWS. Something else if you don't.
+# Follow are required if you are using ES (currently only works on AWS)
+ES_USE_AWS=1
+ES_HOST=http://log_to_your_endpoint
+# If ES is on Amazon following are required
+AWS_ES_ID=yourIAMID
+AWS_ES_SECRET=yoursecret
+AWS_ES_REGION=the_region
+INDEX_NAME=name_of_index
+# Set to 1 if you want to use S3 on AWS. Something else if you don't.
 USE_AWS=1
 # Following are required if you are using S3
 AWS_ID=your_id
