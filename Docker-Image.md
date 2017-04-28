@@ -8,7 +8,8 @@ IDS=cnn,paddlesoft,msnbc
 # Include only if you want to scrape comments
 COMMENTS=1
 # Include below ONLY if you want to use Kafka. Note Kafka is currently not working due to issue #11.
-# USE_KAFKA=1
+USE_KAFKA=1
+KAFKA_PORT=localhost:9092
 # Set to 1 if you want to use AWS. Something else if you don't.
 USE_AWS=1
 # Following are required if you are using S3
