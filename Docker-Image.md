@@ -10,10 +10,11 @@ COMMENTS=1
 # Include below ONLY if you want to use Kafka.
 USE_KAFKA=1
 KAFKA_PORT=localhost:9092
-# Follow are required if you are using ES (currently only works on AWS)
-ES_USE_AWS=1
+# Following are required if you are using ES (currently only works on AWS)
+ES=1
 ES_HOST=http://log_to_your_endpoint
 # If ES is on Amazon following are required
+ES_USE_AWS=1
 AWS_ES_ID=yourIAMID
 AWS_ES_SECRET=yoursecret
 AWS_ES_REGION=the_region
