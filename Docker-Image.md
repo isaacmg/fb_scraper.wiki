@@ -1,5 +1,6 @@
 We have provided a DockerFile that is currently available on DockerHub. Use `docker pull paddlesoft/fb_scraper`
 to get it. This is the same Dockerfile as the one located in our main directory. In order to run the Dockerfile you must first create a variables.list file with the necessary environment variables. More recently you need to have PostgreSQL database setup prior to use. This can be done by creating a Heroku app and using that database or with Docker Compose. Stay tuned as I will add a compose file soon. I'm also planning on creating a separate branch to return to the shelve method.
+
 Example variables.list 
 ```sh
 FB_ID=12345555
