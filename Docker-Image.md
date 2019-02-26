@@ -27,7 +27,7 @@ AWS_SECRET=your_secret
 AWS_REGION=the_region
 BUCKET_NAME=your_bucket_name
 # PostgreSQL is required commit starting with commit e08a967e32a31f6b9036c6ca9a25e0559142bcd6
-db = 'postgres'
+db ='postgres'
 pg_user=postgresqlusername
 pg_password=pgsql_password
 pg_host=https://url_to_heroku_database_host
