@@ -31,7 +31,7 @@ BUCKET_NAME=your_bucket_name
 db='postgres'
 pg_user=postgresqlusername
 pg_password=pgsql_password
-pg_host=https://url_to_heroku_database_host
+pg_host=url_to_heroku_database_host
 pg_db=name_of_db
 
 ```
